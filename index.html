@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Meiji Sales</title>
+  <meta name="description" content="ระบบขายและสต็อกสินค้า ใช้ได้ทั้งบนเว็บและสมาร์ทโฟน">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="referrer" content="no-referrer">
+  <!-- ป้องกัน XSS: อนุญาตเฉพาะสคริปต์จากโดเมนตัวเอง และเรียก API เฉพาะ Google Apps Script -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://drive.google.com https://*.googleusercontent.com https://www.cpmeiji.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com; media-src 'self' blob: data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Meiji Sales">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+  <div id="app"><div class="login-wrap"><div class="skeleton"></div></div></div>
+  <noscript><p style="padding:2rem">ต้องเปิดใช้งาน JavaScript เพื่อใช้แอปนี้</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/seed-ksc.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/voice.js"></script>
+  <script src="js/media.js"></script>
+  <script src="js/picker.js"></script>
+  <script src="js/view-trade.js"></script>
+  <script src="js/view-orders.js"></script>
+  <script src="js/view-products.js"></script>
+  <script src="js/view-import.js"></script>
+  <script src="js/view-dash.js"></script>
+  <script src="js/view-more.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
