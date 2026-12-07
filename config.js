@@ -2,7 +2,7 @@
 window.APP_CONFIG = {
   // วาง URL ของ Apps Script Web App (ลงท้ายด้วย /exec) ที่ได้จากการ Deploy
   // เว้นว่างไว้ = โหมดเดโม (เก็บข้อมูลในเครื่องเท่านั้น ใช้ลองหน้าตาแอป)
-  API_URL: 'https://script.google.com/macros/s/AKfycby_XLFsec8neZ-f7Ml36RQatIOXBxnsl0tPBE08qE-BH6KEXoQvZcgnqd4lKXNWWj96JA/exec',
+  API_URL: 'https://script.google.com/macros/s/AKfycby_OEWGQq0SQyrW3WGGmbp9BupEogvYHcfA5_se33Amv5DANNtwf3MdkZ35AheR4s6k7g/exec',
   APP_NAME: 'Meiji Sales',
   SESSION_HOURS: 12,
   SPEECH_LANG: 'th-TH',
